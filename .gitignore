@@ -24,3 +24,6 @@ local.properties
 # Temporary staging dirs
 windows-store-staging/
 staging_msix*/
+
+# Rule 9 (GLOBAL.AGENTS.md): Exclude PDFs from Git/Firebase (store in Google Drive)
+*.pdf
